@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-hidden bg-pure-white text-ink;
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.empowerment-float {
+  will-change: transform;
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+.empowerment-float-delayed {
+  will-change: transform;
+  animation: floatGentle 5.8s ease-in-out 0.8s infinite;
+}
+
+.empowerment-pulse {
+  will-change: transform, opacity;
+  animation: pulseSoft 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .empowerment-float,
+  .empowerment-float-delayed,
+  .empowerment-pulse {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
