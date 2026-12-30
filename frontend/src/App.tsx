@@ -1,6 +1,5 @@
 import { Route, Routes } from "react-router-dom";
 import Footer from "./components/Footer";
-import Navbar from "./components/Navbar";
 import { StoreProvider } from "./context/StoreContext";
 import AdminPage from "./pages/AdminPage";
 import CartPage from "./pages/CartPage";
@@ -18,7 +17,6 @@ export default function App() {
   return (
     <StoreProvider>
       <div className="flex min-h-screen flex-col overflow-x-hidden bg-pure-white text-ink">
-        <Navbar />
         <main className="flex-1">
           <Routes>
             <Route path="/" element={<HomePage />} />
