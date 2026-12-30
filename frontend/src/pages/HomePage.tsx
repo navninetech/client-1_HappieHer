@@ -27,7 +27,7 @@ const NAV_LINKS = [
   { label: "Contact Us", href: "/contact", active: false },
 ];
 
-const GIRL_LOGO_SRC = "/assets/happiher-girl-mark.png";
+const GIRL_LOGO_SRC = "/happiher-girl-mark.png";
 
 function BrandBadge({
   src = GIRL_LOGO_SRC,
@@ -174,7 +174,7 @@ export default function HomePage() {
         <section className="w-full px-0 py-0 overflow-hidden">
           <div className="w-full relative overflow-hidden">
             <video
-              src="/assets/hero-march.mp4"
+              src="/hero-march.mp4"
               autoPlay={!prefersReducedMotion}
               loop
               muted
@@ -232,7 +232,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="rounded-3xl overflow-hidden bg-pure-white">
                 <video
-                  src="/assets/care-love.mp4"
+                  src="/care-love.mp4"
                   autoPlay={!prefersReducedMotion}
                   loop
                   muted
